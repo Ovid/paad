@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" height="400" role="img" aria-label="Star history for Ovid/paad: 158 stars as of 2026-11-29">
-<title>Star history for Ovid/paad: 158 stars as of 2026-11-29</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" height="400" role="img" aria-label="Star history for Ovid/paad: 159 stars as of 2026-11-30">
+<title>Star history for Ovid/paad: 159 stars as of 2026-11-30</title>
 <desc>Cumulative GitHub stars for Ovid/paad over time.</desc>
 <rect width="800" height="400" fill="#ffffff"/>
 <line x1="60" y1="350" x2="780" y2="350" stroke="#d0d7de" stroke-width="1"/>
@@ -12,15 +12,15 @@
 <text x="52" y="114" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#57606a">150</text>
 <line x1="60" y1="30" x2="780" y2="30" stroke="#d0d7de" stroke-width="1"/>
 <text x="52" y="34" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#57606a">200</text>
-<text x="768" y="370" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#57606a">Nov 29</text>
-<text x="691" y="370" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#57606a">Oct 28</text>
-<text x="604" y="370" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#57606a">Sep 27</text>
-<text x="518" y="370" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#57606a">Aug 27</text>
-<text x="431" y="370" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#57606a">Jul 27</text>
+<text x="768" y="370" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#57606a">Nov 30</text>
+<text x="688" y="370" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#57606a">Oct 28</text>
+<text x="602" y="370" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#57606a">Sep 27</text>
+<text x="516" y="370" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#57606a">Aug 27</text>
+<text x="430" y="370" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#57606a">Jul 27</text>
 <text x="60" y="370" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#57606a">Mar 16</text>
-<polyline fill="none" stroke="#e5533d" stroke-width="2" stroke-dasharray="5 4" points="60,348 63,345 66,344 71,342 85,340 93,339 113,337 147,336 152,334 155,332 160,331 225,326 258,324 261,323 275,320 278,315 314,313 336,310 339,304 342,300 356,299 359,297 400,296 409,294 412,291 414,289 417,283 420,268 423,259 426,254"/>
-<polyline fill="none" stroke="#e5533d" stroke-width="2" points="426,254 428,246 431,235 434,228 437,227 440,222 442,220 445,220 448,216 451,214 453,214 456,214 459,211 462,209 465,209 467,204 470,200 473,196 476,196 479,195 481,192 484,192 487,192 490,192 493,190 495,188 498,188 501,185 504,185 507,185 509,185 512,185 515,185 518,184 520,182 523,182 526,182 529,180 532,179 534,176 537,176 540,174 543,174 546,174 548,174 551,172 554,171 557,171 560,171 562,166 565,166 568,166 571,164 573,163 576,161 579,161 582,161 585,161 587,161 590,161 593,155 596,155 599,150 601,148 604,148 607,148 610,148 613,145 615,144 618,144 621,142 624,142 627,142 629,140 632,140 635,140 638,140 640,140 643,140 646,139 649,136 652,136 654,136 657,136 660,129 663,129 666,129 668,128 671,126 674,123 677,123 680,123 682,121 685,120 688,118 691,116 693,116 696,115 699,115 702,115 705,115 707,115 713,112 716,110 719,110 721,110 724,108 727,108 730,105 733,105 735,105 738,105 741,105 744,104 747,104 749,102 752,102 755,102 758,97 760,97 763,97 766,97 769,97 772,97 774,97 777,97 780,97"/>
-<circle cx="780" cy="97" r="3.5" fill="#e5533d"/>
+<polyline fill="none" stroke="#e5533d" stroke-width="2" stroke-dasharray="5 4" points="60,348 63,345 66,344 71,342 85,340 93,339 113,337 146,336 152,334 155,332 160,331 224,326 257,324 260,323 274,320 277,315 313,313 335,310 338,304 341,300 355,299 357,297 399,296 407,294 410,291 413,289 416,283 419,268 421,259 424,254"/>
+<polyline fill="none" stroke="#e5533d" stroke-width="2" points="424,254 427,246 430,235 433,228 435,227 438,222 441,220 444,220 446,216 449,214 452,214 455,214 458,211 460,209 463,209 466,204 469,200 471,196 474,196 477,195 480,192 483,192 485,192 488,192 491,190 494,188 496,188 499,185 502,185 505,185 508,185 510,185 513,185 516,184 519,182 521,182 524,182 527,180 530,179 533,176 535,176 538,174 541,174 544,174 546,174 549,172 552,171 555,171 558,171 560,166 563,166 566,166 569,164 572,163 574,161 577,161 580,161 583,161 585,161 588,161 591,155 594,155 597,150 599,148 602,148 605,148 608,148 610,145 613,144 616,144 619,142 622,142 624,142 627,140 630,140 633,140 635,140 638,140 641,140 644,139 647,136 649,136 652,136 655,136 658,129 660,129 663,129 666,128 669,126 672,123 674,123 677,123 680,121 683,120 685,118 688,116 691,116 694,115 697,115 699,115 702,115 705,115 711,112 713,110 716,110 719,110 722,108 724,108 727,105 730,105 733,105 736,105 738,105 741,104 744,104 747,102 749,102 752,102 755,97 758,97 761,97 763,97 766,97 769,97 772,97 774,97 777,97 780,96"/>
+<circle cx="780" cy="96" r="3.5" fill="#e5533d"/>
 <rect x="60" y="10" width="10" height="10" fill="#e5533d"/>
 <text x="76" y="19" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#24292f">Ovid/paad — dashed is reconstructed</text>
 <text x="780" y="390" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#57606a">github.com/Ovid/star-history</text>
